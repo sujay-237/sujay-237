@@ -1,10 +1,22 @@
-Local animated GitHub profile package for sujay-237.
+Sujay Lokhande — GitHub Profile README asset package
 
-banner.svg / banner-light.svg — 1280x740 animated profile banners
-lanyard.svg — swinging cybersecurity ID badge
-stats.svg — local profile signal card
-langs.svg — local skill-focus card
-trophies.svg — local custom focus trophy card
-character-transparent.png — transparent anime character source
-face-transparent.png — transparent face crop used by lanyard
-.github/workflows/generate-snake.yml — contribution snake workflow
+Files
+-----
+README.md
+banner.svg
+banner-light.svg
+lanyard.svg
+stats.svg
+langs.svg
+trophies.svg
+github-snake-preview.svg
+character-transparent.png
+face-transparent.png
+.github/workflows/generate-snake.yml
+
+Notes
+-----
+- All local SVG image references in README.md use ?v=1 cache-busting.
+- github-snake-preview.svg is an intentional local fallback so the README never shows a broken image before the GitHub Actions snake workflow has run.
+- The workflow generates the real GitHub contribution snake in the output branch.
+- Local stats/skill/trophy cards do not call third-party rate-limited card APIs.
