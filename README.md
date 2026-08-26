@@ -64,24 +64,22 @@ I am a **Cybersecurity Enthusiast** focused on the intersection of **ethical hac
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=sujay-237&theme=react-dark&hide_border=true&area=true&custom_title=Sujay%27s%20GitHub%20Activity&radius=10&days=31"
+    srcset="https://gh-heat.anishroy.com/api/sujay-237/svg?theme=blue&darkMode=true&showMonthLabels=true&showDayLabels=true&showLegend=true&radius=3&cellSize=11&cellGap=3&v=1"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=sujay-237&theme=github-compact&hide_border=true&area=true&custom_title=Sujay%27s%20GitHub%20Activity&radius=10&days=31"
+    srcset="https://gh-heat.anishroy.com/api/sujay-237/svg?theme=blue&darkMode=false&showMonthLabels=true&showDayLabels=true&showLegend=true&radius=3&cellSize=11&cellGap=3&v=1"
   />
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sujay-237&theme=github-compact&hide_border=true&area=true&custom_title=Sujay%27s%20GitHub%20Activity&radius=10&days=31"
-    alt="Sujay's GitHub activity graph"
+    src="https://gh-heat.anishroy.com/api/sujay-237/svg?theme=blue&darkMode=true&showMonthLabels=true&showDayLabels=true&showLegend=true&radius=3&cellSize=11&cellGap=3&v=1"
+    alt="Sujay's GitHub contribution activity"
     width="100%"
   />
 </picture>
 
 </div>
 
-> **Live GitHub activity — no workflow, output branch, or generated image file required.**
->
-> This replaces the unreliable snake setup with a dynamically generated activity graph based on the public GitHub activity for `sujay-237`.
+> **Live contribution calendar for `sujay-237`** — generated directly from GitHub contribution data. No GitHub Actions workflow or `output` branch is required.
 
 ---
 
